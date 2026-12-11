@@ -8,4 +8,4 @@ Created by Raina Haque, Wake Forest University School of Law. © 2026 Raina Haqu
 
 Work supported by NSF Grant #2126031.
 
-Current site version: v0.47.
+Current site version: v0.48.
